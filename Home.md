@@ -2,9 +2,13 @@
   <img src = "https://github.com/user-attachments/assets/a0c2b99b-2fb2-47a1-808e-e123764fc4bd" width="80%" height="30%">
 </p>
 
-# 코딩 컨벤션은 무엇인가요?
-* **코딩 컨벤션**은 소프트웨어 개발에서 **코드를 작성하는 방식**과 **코드의 구조를 표준화하는 규칙**들의 집합을 말합니다.
-* 이러한 규칙들은 개발자들이 코드를 **일관성**있고 **가독성** 좋게 작성할 수 있도록 도와주며, **협업을 용이**하게 합니다.
+> 이 Wiki는 REST API에 대한 내용, 컨벤션을 설명하는 문서로 HTTP, API에 대해서는 자세히 다루지 않습니다.
+
+# REST API의 탄생
+* **REST**는 **Representational State Transfer**라는 용어의 약자로서 2000년도에 로이 필딩(Roy Fielding)의 박사학위 논문에서 최초로 소개되었습니다.
+* 로이 필딩은 HTTP의 
+
+
 
 <br/><br/>
 
