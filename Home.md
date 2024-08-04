@@ -2,11 +2,13 @@
   <img src = "https://github.com/user-attachments/assets/a0c2b99b-2fb2-47a1-808e-e123764fc4bd" width="80%" height="30%">
 </p>
 
-> 이 Wiki는 REST API에 대한 내용, 컨벤션을 설명하는 문서로 HTTP, API에 대해서는 자세히 다루지 않습니다.
+> 이 Wiki는 REST API에 대한 내용, 컨벤션을 설명하는 문서로 [HTTP](https://ko.wikipedia.org/wiki/HTTP), [API](https://ko.wikipedia.org/wiki/API)에 대해서는 자세히 다루지 않습니다.
+
+<br/>
 
 # REST API의 탄생
 * **REST**는 **Representational State Transfer**라는 용어의 약자로서 2000년도에 로이 필딩(Roy Fielding)의 박사학위 논문에서 최초로 소개되었습니다.
-* 로이 필딩은 HTTP의 
+* 로이 필딩은 HTTP의 주요 저자 중 한 사람
 
 
 
