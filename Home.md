@@ -2,40 +2,17 @@
   <img src = "https://github.com/user-attachments/assets/a0c2b99b-2fb2-47a1-808e-e123764fc4bd" width="80%" height="30%">
 </p>
 
-> 이 Wiki는 REST API에 대한 내용, 컨벤션을 설명하는 문서로 [HTTP](https://ko.wikipedia.org/wiki/HTTP), [API](https://ko.wikipedia.org/wiki/API)에 대해서는 자세히 다루지 않습니다.
-
-<br/>
+> 이 Wiki는 REST API에 대한 컨벤션을 설명하는 문서로 [HTTP](https://ko.wikipedia.org/wiki/HTTP), [API](https://ko.wikipedia.org/wiki/API)에 대해서는 자세히 다루지 않습니다.
 
 # REST API의 탄생
-* **REST**는 **Representational State Transfer**라는 용어의 약자로서 2000년도에 로이 필딩(Roy Fielding)의 박사학위 논문에서 최초로 소개되었습니다.
-* 로이 필딩은 HTTP의 주요 저자 중 한 사람
-
-
-
-<br/><br/>
-
-# 코딩 컨벤션이 왜 필요한가요?
-## 🚀 가독성 향상
-* 일관된 들여쓰기, 변수명과 함수명의 명확한 표기법, 주석을 통한 설명 등은 코드의 가독성을 향상시킵니다.
-* 가독성이 높은 코드는 다른 개발자들이 쉽게 이해하고 유지 보수할 수 있도록 도와줍니다.
+- **REST**는 **Representational State Transfer**라는 용어의 약자로서 2000년도에 로이 필딩(Roy Fielding)의 박사학위 논문에서 최초로 소개되었습니다.
+- 로이 필딩은 HTTP의 주요 저자 중 한 사람으로 그 당시 **웹(HTTP) 설계**의 우수성에 비해 제대로 사용되어지지 못하는 모습에 안타까워하여 웹의 장점을 최대한 활용할 수 있는 **아키텍처**로써 REST를 발표했다고 합니다.
 
 <br/>
 
-## 🐞 버그 예방
-* 일관성 없는 코드는 오류 발생 가능성이 높아집니다.
-* 코딩 컨벤션을 준수함으로써 발생하는 버그를 줄이고, 코드 품질을 향상시킬 수 있습니다.
+# REST 구성
+- 쉽게 말해 REST API는 다음과 같은 구성으로 이루어져있습니다.
 
-<br/>
-
-## ✨ 코드 유지 보수 용이성
-* 일관성 있는 코드 스타일은 코드를 유지 보수하기 쉽게 만듭니다. 
-* 코드의 목적이나 동작을 파악하기 쉬워져서 버그 수정과 기능 개선이 더욱 효율적으로 이루어질 수 있습니다.
-
-<br/>
-
-
-## 👨‍👩‍👧‍👦 팀 협업 개선
-* 팀에서 다수의 개발자들이 함께 작업하는 경우, 일관된 코딩 컨벤션을 따르면 각자가 작성한 코드를 쉽게 이해하고 통합할 수 있습니다.
-* 팀원들 간에 코딩 스타일이 통일되면 협업이 원활해지고 오류 발생 가능성을 줄여줍니다.
-
-<br/>
+### 🔰 자원(Resource) - URI
+### 🔰 행위(Verb) - HTTP METHOD
+### 🔰 표현(Representations)
