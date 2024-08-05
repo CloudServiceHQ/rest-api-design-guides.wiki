@@ -165,3 +165,13 @@ POST /members/{member-id}/image HTTP/1.1
 HOST: xxx.xxx.xxx
 Accept: image/jpg
 ```
+
+<br />
+
+## REST 리소스 간 연관 관계는 슬래시 구분자(`/`)로 계층 관계로 표현
+- 일반적으로 소유 `has`의 관계를 표현할 때 `/리소스명/리소스ID/관계가 있는 다른 리소스명`으로 표현할 수 있다.
+
+_좋은 예_
+```text
+GET /members/{member-id}/devices
+```
