@@ -29,16 +29,16 @@
 
 _나쁜 예_
 ```text
-GET /members/delete/{memberId} 
+GET /members/delete/{member-id} 
 
 PATCH /members/change/password
 ```  
 
 _좋은 예_
 ```text
-DELETE /members/{memberId} 
+DELETE /members/{member-id} 
 
-PATCH /members/{memberId}/password
+PATCH /members/{member-id}/password
 ```
 
 <br />
@@ -49,7 +49,7 @@ PATCH /members/{memberId}/password
 
 _나쁜 예_
 ```text
-GET /members/show/{memberId} ❌ show는 행위. 보겠다는 의도는 알겠지만 권장하지 않음
+GET /members/show/{member-id} ❌ show는 행위. 보겠다는 의도는 알겠지만 권장하지 않음
 
 PATCH /members/change/password ❌ change는 행위. 바꾼다는 의도는 알겠지만 권장하지 않음
 
@@ -58,9 +58,9 @@ GET /members/insert ❌ GET 메서드는 리소스 생성에 맞지 않음
 
 _좋은 예_
 ```text
-GET /members/{memberId} ✅
+GET /members/{member-id} ✅
 
-PATCH /members/{memberId}/password ✅
+PATCH /members/{member-id}/password ✅
 
 POST /members ✅
 ```
