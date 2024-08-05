@@ -5,4 +5,7 @@
 
   📌 자원에 대한 행위는 HTTP Method(**GET, POST, PUT/PATCH, DELETE**)로 표현한다.
 
-## REST API 
+<br />
+
+# REST API URI 명명 규칙
+## 1. URI는 
