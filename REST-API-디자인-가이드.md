@@ -29,17 +29,19 @@ PATCH /members/{memberId}/password
 <br />
 
 ## 2. 자원에 대한 행위는 HTTP Method(`GET`, `POST`, `PUT/PATCH`, `DELETE` 등)로 표현
+> 회원 정보를 가져올 때는 `GET`  
+  회원 추가 시의 행위를 표현하고자 할 때는 `POST` Method를 사용하여 표현한다.
 
 _나쁜 예_
 ```text
-GET /members/delete/{memberId} 
+GET /members/show/{memberId} ❌ show는 행위. 보겠다는 의도는 알겠지만 권장하지 않음
 
-GET /members/create
+GET /members/insert ❌ GET 메서드는 리소스 생성에 맞지 않음 
 ```  
 
 _좋은 예_
 ```text
-DELETE /members/{memberId} 
+GET /members/{memberId} ✅
 
-POST /members
+POST /members ✅
 ```
