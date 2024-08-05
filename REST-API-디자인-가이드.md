@@ -8,4 +8,18 @@
 <br />
 
 # REST API URI 설계 규칙
-## 1. URI는 
+## 1. 리소스명은 동사보다는 명사를 사용
+- URI는 정보의 자원을 표현해야 한다.
+- URI는 자원(리소스)를 표현하는데 중점을 두어야 하므로 **행위에 대한 표현**이 들어가서는 안된다.
+
+_나쁜 예_
+```text
+GET /members/delete/1 
+
+PATCH /members/change/password
+```  
+
+_좋은 예_
+```text
+intangibleAssets (무형자산)
+```
