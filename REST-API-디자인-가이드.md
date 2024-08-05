@@ -132,3 +132,36 @@ GET /store/vendor-management/{vendor-id}
 GET /store/item-management/{item-id}
 ```
 
+<br />
+
+## 7. URI에는 소문자만 허용
+- 대소문자에 따라 다른 리소스로 인식하게 되기 때문에 URI 경로에 소문자만 사용한다.
+
+_나쁜 예_
+```text
+POST /Members/{member-id}/Image
+```  
+
+_좋은 예_
+```text
+POST /members/{member-id}/image
+```
+
+<br />
+
+## 8. 파일 확장자는 URI에 포함 금지
+- 메시지 바디 내용의 포맷을 나타내기 위한 파일 확장자를 URI 안에 포함시키지 않는다. 
+
+_나쁜 예_
+```text
+POST /members/{member-id}/image.jpg
+```  
+
+_좋은 예_
+```text
+✅ Accept header를 사용
+
+POST /members/{member-id}/image HTTP/1.1
+HOST: xxx.xxx.xxx
+Accept: image/jpg
+```
