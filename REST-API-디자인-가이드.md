@@ -3,7 +3,22 @@
 
   📌 URI는 **정보의 자원을 표현**해야 한다.  
 
-  📌 자원에 대한 행위는 HTTP Method(**`GET`**, **`POST`**, **`PUT/PATCH`**, **`DELETE`**)로 표현한다.
+  📌 자원에 대한 행위는 HTTP Method(**`GET`**, **`POST`**, **`PUT/PATCH`**, **`DELETE`**)로 표현한다.  
+    
+### HTTP Method
+- **POST, GET, PUT/PATCH, DELETE 이 5가지의 Method를 가지고 CRUD를 할 수 있습니다.**
+
+| METHOD             | 역할                                                                |
+| ----------------- | ------------------------------------------------------------------ |
+| POST | POST를 통해 해당 URI를 요청하면 리소스를 **생성**한다. |
+| GET | GET을 통해 리소스를 **조회**합니다. 리소스를 **조회**하고 해당 도큐먼트에 대한 자세한 정보를 가져온다. |
+| PUT | PUT을 통해 해당 리소스를 **수정**한다. |
+| PATCH | PATCH를 통해 해당 리소스를 **수정**한다. |
+| DELETE | DELETE를 통해 해당 리소스를 **삭제**한다. |
+
+> [PUT과 PATCH 차이](https://velog.io/@vagabondms/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%84%B0%EB%94%94-PUT%EA%B3%BC-PATCH-%EC%B0%A8%EC%9D%B4)
+
+
 
 <br />
 
