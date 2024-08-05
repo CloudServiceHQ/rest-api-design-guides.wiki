@@ -29,3 +29,17 @@ PATCH /members/{memberId}/password
 <br />
 
 ## 2. 자원에 대한 행위는 HTTP Method(`GET`, `POST`, `PUT/PATCH`, `DELETE` 등)로 표현
+
+_나쁜 예_
+```text
+GET /members/delete/{memberId} 
+
+GET /members/create
+```  
+
+_좋은 예_
+```text
+DELETE /members/{memberId} 
+
+POST /members
+```
