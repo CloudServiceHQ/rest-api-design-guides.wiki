@@ -23,6 +23,22 @@
 <br />
 
 # REST API URI 설계 규칙
+## URI는 직관적으로
+- URI만 봐도 무엇을 하는 것인지 상세 스펙을 보지 않아도 알 수 있어야 한다.
+- 본인만 인지하고 있는 축약어라면 사용하지 않고 가능한 풀네임을 사용한다.
+
+_나쁜 예_
+```text
+POST /members/business-logic
+```  
+
+_좋은 예_
+```text
+GET /members/delete/{member-id} 
+
+PATCH /members/change/password
+```  
+
 ## 리소스명은 동사보다는 명사를 사용
 - URI는 정보의 자원을 표현해야 한다.
 - URI는 자원(리소스)를 표현하는데 중점을 두어야 하므로 **행위에 대한 표현**이 들어가서는 안된다.
