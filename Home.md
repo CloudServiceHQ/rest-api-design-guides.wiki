@@ -2,7 +2,7 @@
   <img src = "https://github.com/user-attachments/assets/a0c2b99b-2fb2-47a1-808e-e123764fc4bd" width="80%" height="30%">
 </p>
 
-> 이 Wiki는 REST API에 대한 컨벤션을 설명하는 문서로 [HTTP](https://ko.wikipedia.org/wiki/HTTP), [API](https://ko.wikipedia.org/wiki/API), [URI](https://ko.wikipedia.org/wiki/%ED%86%B5%ED%95%A9_%EC%9E%90%EC%9B%90_%EC%8B%9D%EB%B3%84%EC%9E%90)에 대해서는 자세히 다루지 않습니다.
+> 이 Wiki는 REST API에 대한 컨벤션을 설명하는 문서로 [HTTP](https://ko.wikipedia.org/wiki/HTTP), [API](https://ko.wikipedia.org/wiki/API), [URI](https://ko.wikipedia.org/wiki/%ED%86%B5%ED%95%A9_%EC%9E%90%EC%9B%90_%EC%8B%9D%EB%B3%84%EC%9E%90) 등에 대해서는 자세히 다루지 않습니다.
 
 <br/>
 
@@ -23,3 +23,18 @@
 # REST의 특징은 무엇인가요?
 ## 1. Uniform (유니폼 인터페이스)
 - Uniform Interface는 **URI로 지정한 리소스에 대한 조작**을 **통일**되고 한정적인 인터페이스로 수행하는 **아키텍처 스타일**을 말합니다.
+
+<br/>
+
+## 2. Stateless (무상태성)
+- REST는 무상태성 성격을 갖습니다.
+- 다시 말해 **작업을 위한 상태정보를 따로 저장하고 관리하지 않습니다.**
+  > 세션 정보나 쿠키 정보를 별도로 저장하고 관리하지 않기 때문에 API 서버는 들어오는 요청만을 단순히 처리하면 됩니다.   
+    때문에 서비스의 자유도가 높아지고 서버에서 불필요한 정보를 관리하지 않음으로써 구현이 단순해집니다.
+
+<br/>
+
+## 3. Cacheable (캐시 가능)
+- REST의 가장 큰 특징 중 하나는 **HTTP라는 기존 웹표준을 그대로 사용**하기 때문에, 웹에서 사용하는 기존 인프라를 **그대로 활용이 가능**합니다.
+- 따라서 HTTP가 가진 **캐싱 기능이 적용 가능**합니다.
+- HTTP 프로토콜 표준에서 사용하는 `Last-Modified` 태그나 `E-Tag`를 이용하면 캐싱 구현이 가능합니다.
