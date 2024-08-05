@@ -14,12 +14,14 @@
 
 _나쁜 예_
 ```text
-GET /members/delete/1 
+GET /members/delete/{memberId} 
 
 PATCH /members/change/password
 ```  
 
 _좋은 예_
 ```text
-intangibleAssets (무형자산)
+DELETE /members/{memberId} 
+
+PATCH /members/{memberId}/password
 ```
