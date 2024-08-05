@@ -38,7 +38,8 @@ GET /store/item-management/{item-id}
 <br/>
 
 ## URI에 API 표기
-- 
+- API임을 URI에서 표현되어야 한다.
+
 
 <br/>
 
