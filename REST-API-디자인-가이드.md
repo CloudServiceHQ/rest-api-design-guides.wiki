@@ -25,3 +25,7 @@ DELETE /members/{memberId}
 
 PATCH /members/{memberId}/password
 ```
+
+<br />
+
+## 2. 자원에 대한 행위는 HTTP Method(GET, POST, PUT/PATCH, DELETE 등)로 표현
