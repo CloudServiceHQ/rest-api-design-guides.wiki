@@ -112,3 +112,23 @@ GET /store/vendor-management/{vendor-id}
 GET /store/item-management/{item-id}
 ```
 
+<br />
+
+## 6. 언더스코어(`_`)는 사용 금지
+- 글꼴에 따라 다르긴 하지만 언더스코어(`_`)는 보기 어렵거나 밑줄 때문에 문자가 가려지기도 한다.
+- 이런 문제를 피하기 위해 밑줄 대신 하이픈(`-`)을 사용한다.
+
+_나쁜 예_
+```text
+GET /store/vendor_management/{vendor-id}
+
+GET /store/item_management/{item-id}
+```  
+
+_좋은 예_
+```text
+GET /store/vendor-management/{vendor-id}
+
+GET /store/item-management/{item-id}
+```
+
