@@ -71,7 +71,7 @@ POST /members ✅
 
 _좋은 예_
 ```text
-GET /spaces/{member-id} 
+GET /houses/apartments
 
-PATCH /members/{member-id}/password
+GET /animals/mammals/whales
 ```
