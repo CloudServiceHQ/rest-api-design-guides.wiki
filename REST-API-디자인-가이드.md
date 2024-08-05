@@ -7,5 +7,5 @@
 
 <br />
 
-# REST API URI 명명 규칙
+# REST API URI 설계 규칙
 ## 1. URI는 
