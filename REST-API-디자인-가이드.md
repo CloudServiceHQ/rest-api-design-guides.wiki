@@ -18,8 +18,6 @@
 
 > [PUT과 PATCH 차이](https://velog.io/@vagabondms/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%84%B0%EB%94%94-PUT%EA%B3%BC-PATCH-%EC%B0%A8%EC%9D%B4)
 
-
-
 <br />
 
 # REST API URI 설계 규칙
@@ -29,14 +27,12 @@
 
 _나쁜 예_
 ```text
-POST /members/business-logic
+GET /store/item-mngt/{item-id}
 ```  
 
 _좋은 예_
 ```text
-GET /members/delete/{member-id} 
-
-PATCH /members/change/password
+GET /store/item-managementt/{item-id}
 ```  
 
 ## 리소스명은 동사보다는 명사를 사용
