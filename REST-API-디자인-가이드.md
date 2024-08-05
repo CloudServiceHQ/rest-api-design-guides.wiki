@@ -32,8 +32,10 @@ GET /store/item-mngt/{item-id}
 
 _좋은 예_
 ```text
-GET /store/item-managementt/{item-id}
+GET /store/item-management/{item-id}
 ```  
+
+<br/>
 
 ## 리소스명은 동사보다는 명사를 사용
 - URI는 정보의 자원을 표현해야 한다.
