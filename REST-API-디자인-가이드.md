@@ -51,12 +51,16 @@ _나쁜 예_
 ```text
 GET /members/show/{memberId} ❌ show는 행위. 보겠다는 의도는 알겠지만 권장하지 않음
 
+PATCH /members/change/password ❌ change는 행위. 바꾼다라는 의도는 알겠지만 권장하지 않음
+
 GET /members/insert ❌ GET 메서드는 리소스 생성에 맞지 않음 
 ```  
 
 _좋은 예_
 ```text
 GET /members/{memberId} ✅
+
+PATCH /members/{memberId}/password ✅
 
 POST /members ✅
 ```
