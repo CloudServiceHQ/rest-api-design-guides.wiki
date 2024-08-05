@@ -64,3 +64,7 @@ PATCH /members/{memberId}/password ✅
 
 POST /members ✅
 ```
+
+<br />
+
+## 3. 슬래시 구분자(`/`)는 계층 관계를 나타내는 데 사용
