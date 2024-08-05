@@ -92,3 +92,23 @@ _좋은 예_
 ```text
 GET /houses/apartments
 ```
+
+<br />
+
+## 5. 하이픈(`-`)은 URI 가독성을 높이는데 사용
+- URI를 쉽게 읽고 해석하기 위해, 불가피하게 긴 URI 경로를 사용하게 된다면 하이픈(`-`)을 사용한다.
+
+_나쁜 예_
+```text
+GET /store/vendormanagement/{vendor-id}
+
+GET /store/itemmanagement/{item-id}
+```  
+
+_좋은 예_
+```text
+GET /store/vendor-management/{vendor-id}
+
+GET /store/item-management/{item-id}
+```
+
