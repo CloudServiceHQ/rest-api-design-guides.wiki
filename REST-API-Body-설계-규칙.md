@@ -1,1 +1,1 @@
-REST API Request & Response Body 설계 규칙
+# REST API `Request Body`, `Response Body` 설계 규칙
