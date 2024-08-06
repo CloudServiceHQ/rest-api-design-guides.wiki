@@ -1,0 +1,1 @@
+REST API URI 설계 규칙
