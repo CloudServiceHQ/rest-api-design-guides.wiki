@@ -90,16 +90,19 @@ GET api.example.com/v1/members
 
 <br/>
 
-## 리소스명은 동사보다는 명사를 사용
+## 리소스명은 가능한 동사보다는 명사를 사용
 
 - URI는 정보의 자원을 표현해야 한다.
 - URI는 자원(리소스)를 표현하는데 중점을 두어야 하므로 **행위에 대한 표현**이 들어가서는 안된다.
+- 단, **복잡한 행위에 대해서만 동사를 URI에 포함시키는 것을 용인**한다.
+  - 동사를 포함하는 URI 규칙은 `/리소스/{리소스ID}/행위` 템플릿을 따른다.
 
 _나쁜 예_
 
 ```text
 GET /members/delete/{member-id}
 
+PATCH /members/init/password
 PATCH /members/change/password
 ```
 
@@ -108,7 +111,10 @@ _좋은 예_
 ```text
 DELETE /members/{member-id}
 
-PATCH /members/{member-id}/password
+✅ 비밀번호 초기화 → 비밀번호 변경 비지니스 로직일 때 초기화와 변경을 함께 표현하기 모호함
+✅ 따라서 행위에 대해서 동사 사용을 용인
+PATCH /members/{member-id}/password/init
+PATCH /members/{member-id}/password/change
 ```
 
 <br />
@@ -123,7 +129,7 @@ _나쁜 예_
 ```text
 GET /members/show/{member-id} ❌ show는 행위. 보겠다는 의도는 알겠지만 권장하지 않음
 
-PATCH /members/change/password ❌ change는 행위. 바꾼다는 의도는 알겠지만 권장하지 않음
+PATCH /members/update/profile-image ❌ update는 행위. 바꾼다는 의도는 알겠지만 권장하지 않음
 
 GET /members/insert ❌ GET 메서드는 리소스 생성에 맞지 않음
 ```
@@ -133,7 +139,7 @@ _좋은 예_
 ```text
 GET /members/{member-id} ✅
 
-PATCH /members/{member-id}/password ✅
+PATCH /members/{member-id}/profile-image ✅
 
 POST /members ✅
 ```
