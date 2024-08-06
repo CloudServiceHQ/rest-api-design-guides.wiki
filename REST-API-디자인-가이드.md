@@ -129,7 +129,7 @@ _나쁜 예_
 ```text
 GET /members/show/{member-id} ❌ show는 행위. 보겠다는 의도는 알겠지만 권장하지 않음
 
-PATCH /members/update/profile-image ❌ update는 행위. 바꾼다는 의도는 알겠지만 권장하지 않음
+PATCH /members/change/profile-image ❌ change는 행위. 바꾼다는 의도는 알겠지만 권장하지 않음
 
 GET /members/insert ❌ GET 메서드는 리소스 생성에 맞지 않음
 ```
@@ -335,4 +335,30 @@ _좋은 예_
 
 ```text
 GET /members/{member-id}/like/devices (관계명이 애매하거나 구체적 표현이 필요할 때)
+```
+
+<br />
+
+## 일관성 유지하기
+
+- URI에 일관된 용어를 사용한다.
+  > 예를 들어 `사용자`를 `member`로 하기로 했다면 `사용자`에 대해서는 `member`를 유지해야 한다.  
+  >  어디는 `member`, 어디는 `user`, 어디는 `client` 등으로 진행해서는 일관성이 떨어지고, API를 보는 사람마다 서로 다르게 해석할 수 있게 되므로 이런 사용은 허용하지 않는다.
+
+_나쁜 예_
+
+```text
+GET /api/v1/members
+
+GET /api/v1/users/{user-id}
+
+GET /api/v1/members/{user-id}
+```
+
+_좋은 예_
+
+```text
+GET /api/v1/members
+
+GET /api/v1/members/{member-id}
 ```
