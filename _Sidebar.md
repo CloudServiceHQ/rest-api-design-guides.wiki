@@ -3,4 +3,4 @@
 ## ✔ [[REST API 디자인 가이드|REST API 디자인 가이드]]
 
 * [[URI 설계 규칙|REST API URI 설계 규칙]]
-* [[Body 설계 규칙|REST API Body 설계 규칙]]
+* [[BODY 설계 규칙|REST API Body 설계 규칙]]
